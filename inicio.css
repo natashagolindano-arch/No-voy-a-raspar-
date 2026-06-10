@@ -1,0 +1,44 @@
+*{
+  margin:0;
+  padding:0;
+  box sizing:border box;
+  
+}
+body{
+  color: aqua;
+  background-color: aqua;
+  line-height: 1.2;
+  display:flex ;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+header{
+  background:pink;
+  color:blue;
+  padding:1 rem;
+  disoplay:flex;
+  justify-content: space between;
+  align-items:center; 
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:10px;
+}
+
+section{
+  flex:1;
+  background-color:purple;
+  color:red;
+  padding:100px
+}
+
+img{
+  width:50%;
+  height:100%;
+  border-radius:20%;
+  border:3px solid white;
+}
+
+
